@@ -1,0 +1,154 @@
+{
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
+ "evidence": {
+  "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
+  "inputs": {
+   "description": "Check Codex approval requests with typed Jev judgments and fixed policy rules before Guardian reviews them.",
+   "icon_sha256": "aee1014cc8b02eaf6c917f4f8adfc2e7dd46bb8c21caff1490798c2fc55b7cb0",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "0f5ea5eedb459f0c71136e41940146bd81fe04b55574fb9318c11bec201f59bf",
+   "owner": "Jev-Engineering",
+   "repo": "jev-codex-approval",
+   "topics": [
+    "approval-policy",
+    "cli",
+    "codex",
+    "complete-tech-ai-research",
+    "jev",
+    "python"
+   ],
+   "type": "cli",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "3e8ba6cbf5831f3e29d127ac8066b7e1245423a4ad6f08bda8f58994e9a032e4"
+   },
+   "assets/banner.jpg": {
+    "sha256": "a66464f560459c07723b66c43d0045c1b91f6b018a4c0eacf8269c2dc01a25a7"
+   },
+   "docs/images/banner.png": {
+    "sha256": "3df1309ddaf323b851926b8675ee66211ae2b520790e77e688e71dd7d245e709"
+   },
+   "docs/images/card.svg": {
+    "sha256": "10d64ea52b85621113039277287e29040bf2deb74a1119c6a4f15cdc55a4735d"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "2d60b6f33d16b52052b25df1d229acae3590da56f671e559ce98e23f09e6330f",
+ "inputs": {
+  "description": "Check Codex approval requests with typed Jev judgments and fixed policy rules before Guardian reviews them.",
+  "icon_sha256": "aee1014cc8b02eaf6c917f4f8adfc2e7dd46bb8c21caff1490798c2fc55b7cb0",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": "0f5ea5eedb459f0c71136e41940146bd81fe04b55574fb9318c11bec201f59bf",
+  "owner": "Jev-Engineering",
+  "repo": "jev-codex-approval",
+  "topics": [
+   "approval-policy",
+   "cli",
+   "codex",
+   "complete-tech-ai-research",
+   "jev",
+   "python"
+  ],
+  "type": "cli",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 152510,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      152.9,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Experimental"
+    },
+    {
+     "box": [
+      684.9,
+      243.0,
+      141.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "manifest",
+     "text": "Python 3.11+"
+    },
+    {
+     "box": [
+      838.0,
+      243.0,
+      191.5,
+      38
+     ],
+     "kind": "attr",
+     "source": "manifest",
+     "text": "No dependencies"
+    },
+    {
+     "box": [
+      1041.4,
+      243.0,
+      91.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "readme",
+     "text": "Offline"
+    }
+   ],
+   "fingerprint": "2d60b6f33d16b52052b25df1d229acae3590da56f671e559ce98e23f09e6330f",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1378768490,
+   "scale": 2,
+   "sha256": "3df1309ddaf323b851926b8675ee66211ae2b520790e77e688e71dd7d245e709"
+  },
+  "card.svg": {
+   "bytes": 24331,
+   "fingerprint": "2d60b6f33d16b52052b25df1d229acae3590da56f671e559ce98e23f09e6330f",
+   "repository_id": 1378768490,
+   "sha256": "10d64ea52b85621113039277287e29040bf2deb74a1119c6a4f15cdc55a4735d"
+  }
+ },
+ "provenance": {
+  "fingerprint": "2d60b6f33d16b52052b25df1d229acae3590da56f671e559ce98e23f09e6330f",
+  "first_run_at": "2026-12-29T00:51:38Z",
+  "last_changed_at": "2026-12-29T00:51:38Z",
+  "last_run_at": "2026-12-29T00:51:38Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "Jev-Engineering/jev-codex-approval",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
