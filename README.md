@@ -1,3 +1,13 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="jev-codex-approval by Jev Engineering" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**Jev Engineering** · [All repositories](https://github.com/Jev-Engineering) · [Docs](docs/) · [Contributing](CONTRIBUTING.md) · [Security](https://github.com/Jev-Engineering/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
 <p align="center"><img src="assets/banner.jpg" alt="A teal beam splits into blue, amber and violet question shapes, converges through a gate arch and continues to a terminal in an observatory night sky." width="100%"></p>
 
 <div align="center">
@@ -8,7 +18,7 @@
 
 An experimental approval preflight for Codex — built around narrow questions, deterministic decisions, and host-owned execution.
 
-[![Python contract tests](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval/actions/workflows/python-tests.yml/badge.svg)](https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval/actions/workflows/python-tests.yml)
+[![Python contract tests](https://github.com/Jev-Engineering/jev-codex-approval/actions/workflows/python-tests.yml/badge.svg)](https://github.com/Jev-Engineering/jev-codex-approval/actions/workflows/python-tests.yml)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-14b8a6)](LICENSE)
 ![Status: Experimental](https://img.shields.io/badge/Status-Experimental-a78bfa)
@@ -63,7 +73,7 @@ The package contains the executable Python policy engine, the documented TypeSaf
 Clone the repository and enter the project directory:
 
 ```sh
-git clone https://github.com/CompleteTech-LLC-AI-Research/jev-codex-approval.git
+git clone https://github.com/Jev-Engineering/jev-codex-approval.git
 cd jev-codex-approval
 ```
 
@@ -158,3 +168,21 @@ Start with [CONTRIBUTING.md](CONTRIBUTING.md). Routing and schema changes need f
 ## License
 
 Released under the [MIT License](LICENSE). See [NOTICE](NOTICE) for project notices.
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
